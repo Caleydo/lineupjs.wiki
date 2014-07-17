@@ -1,3 +1,5 @@
+This tutorial is available as a video on [Vimeo](https://vimeo.com/101017953).
+
 LineUp Web is an interactive technique to visualize and explore rankings with multiple attributes. In this tutorial we’ve loaded the QS World University Ranking dataset from 2012. Initially LineUp is configured as a table of bar charts with columns for each attribute. The rank column will show the ranking of the school, which is empty at first. There are also text columns, and numeric scoring columns that represent the data value as a horizontal bar:
 
 ![](https://github.com/jeffbaumes/lineup.js/raw/docs/docs/initial.png)
