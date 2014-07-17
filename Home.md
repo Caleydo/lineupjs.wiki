@@ -1,1 +1,1 @@
-Welcome to the lineup.js wiki!
+[Tutorial](https://github.com/Caleydo/lineup.js/wiki/Tutorial)
