@@ -73,3 +73,10 @@ LineUp.js currently supports following column types:
  * `number`: Besides the type, the description requires:
   * `domain`: the domain of this number column, the value is used to initialize a [D3 Linear Scale](https://github.com/mbostock/d3/wiki/Quantitative-Scales#linear_domain)
   * `range` (optional, default: `[0,1]): similar to the `domain` the range of the linear scale can be defined
+
+## Layout Columns
+Layout columns are used to specify the LineUp.js frontend layout. Besides the `width` of the column given in pixel, following different `types` are supported:
+ * `single` [default]: requires an additional `column` attribute, containing the column name to display
+ * `rank`: a simple rank column, showing the rank of each row
+ * `combined`: a stacked column, which requires to specify its `children` as columns. The weights are automatically computed from the distribution of column widths.
+
