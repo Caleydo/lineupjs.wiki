@@ -8,7 +8,8 @@ Install [Node.js](http://nodejs.org/), [Yeoman](http://yeoman.io/) and the [Phov
 
 1. Create an empty workspace directory: `mkdir lineup_workspace && cd lineup_workspace`
 2. Clone repositories
-  1. Clone LineUp repository: `git clone https://github.com/Caleydo/lineup.js.git`
+  1. Clone LineUp repository: `git clone -b release_1.x https://github.com/Caleydo/lineup.js.git`
+     (Note: make sure to check out LineUp >= 1.x)
   2. Clone the demo page: `git clone https://github.com/sgratzl/lineup_demos_source.git`
   3. (Optional) If you want to modify check other plugins (e.g, phovea_importer) clone them, too: `git clone https://github.com/phovea/phovea_importer.git`
 5. Create workspace: `yo phovea:ueber` (Note: [command might be renamed](https://github.com/phovea/generator-phovea/issues/39)) with the following inputs:
