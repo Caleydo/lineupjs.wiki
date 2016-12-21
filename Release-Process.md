@@ -36,7 +36,7 @@ npm publish
 1. prepare next development version
 
   ```
-TODO change package.json and bower.json and set the development version e.g. 1.0.0-SNAPSHOT
+TODO change package.json and bower.json and set the development version e.g. 1.0.1-SNAPSHOT
 git commit -m "next development version"
 git push origin
 ```
