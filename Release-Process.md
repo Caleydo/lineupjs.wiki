@@ -9,6 +9,7 @@ npm install
 
   ```
 # TODO change package.json and bower.json and set the target version e.g. 1.0.0
+git add -A
 git commit -m "prepare v1.0.0"
 ```
 1. test current setup
@@ -37,6 +38,7 @@ npm publish
 
   ```
 TODO change package.json and bower.json and set the development version e.g. 1.0.1-SNAPSHOT
+git add -A
 git commit -m "next development version"
 git push origin
 ```
